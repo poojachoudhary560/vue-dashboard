@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "vue": "^2.5.22",
-    "vuetify": "2.0.7"
+    "vuetify": "3.0.0"
   },
   "devDependencies": {
     "@vue/cli-plugin-babel": "3.6.0",
